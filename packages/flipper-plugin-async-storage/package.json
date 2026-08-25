@@ -17,7 +17,8 @@
   "author": "Faustino Kialungila <faustino.kialungila@gmail.com>",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/Fausto95/rn-async-storage-flipper"
+    "url": "https://github.com/Fausto95/rn-async-storage-flipper",
+    "directory": "packages/flipper-plugin-async-storage"
   },
   "peerDependencies": {
     "flipper": "latest"
